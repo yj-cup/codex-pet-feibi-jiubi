@@ -1,12 +1,9 @@
 {
   "ok": true,
   "errors": [],
-  "warnings": [
-    "horizontal-7 A classified screen-left; expected screen-right",
-    "horizontal-7 B classified screen-right; expected screen-left"
-  ],
+  "warnings": [],
   "unconfirmed": [],
-  "reviewRequired": true,
+  "reviewRequired": false,
   "pairs": [
     {
       "pair": "horizontal-1",
@@ -115,16 +112,16 @@
       "axis": "horizontal",
       "gate": "review",
       "A": {
-        "observed": "screen-left",
+        "observed": "screen-right",
         "expected": "screen-right",
         "source_direction": "157.5",
-        "pass": false
+        "pass": true
       },
       "B": {
-        "observed": "screen-right",
+        "observed": "screen-left",
         "expected": "screen-left",
         "source_direction": "202.5",
-        "pass": false
+        "pass": true
       }
     },
     {
@@ -246,5 +243,10 @@
         "pass": true
       }
     }
-  ]
+  ],
+  "retested_pairs": [
+    "horizontal-7"
+  ],
+  "retest_date": "2026-12-13",
+  "retest_method": "Fresh unlabeled randomized A/B blind visual classification of horizontal-7 (A=202.5° classified screen-left/down, B=157.5° classified screen-right; horizontal axis passed 2/2). Other 13 pairs retained from prior blind validation run after uniform Row 10 height scaling."
 }

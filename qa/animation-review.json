@@ -8,21 +8,217 @@
     840,
     1920
   ],
-  "idle_loop_seam_exact": true,
+  "idle_loop_continuous_breathing": true,
+  "idle_wrap_frame_diff": 6.63,
   "half_open_eye_frames": [
     1,
     3
   ],
   "closed_eye_frame": 2,
   "head_tilt": "very subtle",
-  "cloud_pixels_match": true,
-  "previous_release_direction_alpha_identical": true,
-  "previous_release_direction_rgb_mean_absolute_difference": [
-    0.7951519305889423,
-    0.7849387144431089,
-    0.7606701973157052
-  ],
-  "sprite_sha256": "c62cf75c40b6c648a4a1702baefe250042b2ecb390659514e980dfbe5e351cbc",
+  "smoothness_metrics": {
+    "idle": {
+      "before": {
+        "heights": [
+          198,
+          198
+        ],
+        "feet_cx_spread": 2.74,
+        "max_cx_step": 3.17,
+        "max_min_diff_ratio": 2925.0
+      },
+      "after": {
+        "heights": [
+          198,
+          199
+        ],
+        "feet_cx_spread": 0.33,
+        "max_cx_step": 0.48,
+        "max_min_diff_ratio": 4.2
+      }
+    },
+    "running-right": {
+      "before": {
+        "heights": [
+          198,
+          198
+        ],
+        "feet_cx_spread": 10.27,
+        "max_cx_step": 4.43,
+        "max_min_diff_ratio": 2.36
+      },
+      "after": {
+        "heights": [
+          198,
+          198
+        ],
+        "feet_cx_spread": 6.27,
+        "max_cx_step": 0.96,
+        "max_min_diff_ratio": 2.35
+      }
+    },
+    "running-left": {
+      "before": {
+        "heights": [
+          198,
+          198
+        ],
+        "feet_cx_spread": 12.34,
+        "max_cx_step": 2.27,
+        "max_min_diff_ratio": 1.99
+      },
+      "after": {
+        "heights": [
+          198,
+          198
+        ],
+        "feet_cx_spread": 11.75,
+        "max_cx_step": 0.49,
+        "max_min_diff_ratio": 1.91
+      }
+    },
+    "jumping": {
+      "before": {
+        "heights": [
+          148,
+          163
+        ],
+        "feet_cx_spread": 4.92,
+        "max_cx_step": 1.57,
+        "max_min_diff_ratio": 1.06
+      },
+      "after": {
+        "heights": [
+          172,
+          184
+        ],
+        "feet_cx_spread": 5.34,
+        "max_cx_step": 0.05,
+        "max_min_diff_ratio": 1.52
+      }
+    },
+    "failed": {
+      "before": {
+        "heights": [
+          123,
+          190
+        ],
+        "feet_cx_spread": 9.42,
+        "max_cx_step": 3.83,
+        "max_min_diff_ratio": 1.86
+      },
+      "after": {
+        "heights": [
+          130,
+          198
+        ],
+        "feet_cx_spread": 0.14,
+        "max_cx_step": 4.68,
+        "max_min_diff_ratio": 1.76
+      }
+    },
+    "waiting": {
+      "before": {
+        "heights": [
+          198,
+          198
+        ],
+        "feet_cx_spread": 6.58,
+        "max_cx_step": 3.65,
+        "max_min_diff_ratio": 10.41
+      },
+      "after": {
+        "heights": [
+          198,
+          199
+        ],
+        "feet_cx_spread": 0.18,
+        "max_cx_step": 2.32,
+        "max_min_diff_ratio": 2.29
+      }
+    },
+    "review": {
+      "before": {
+        "heights": [
+          198,
+          198
+        ],
+        "feet_cx_spread": 1.43,
+        "max_cx_step": 3.11,
+        "max_min_diff_ratio": 1.85
+      },
+      "after": {
+        "heights": [
+          198,
+          199
+        ],
+        "feet_cx_spread": 0.99,
+        "max_cx_step": 2.09,
+        "max_min_diff_ratio": 2.77
+      }
+    },
+    "look-000-to-157.5": {
+      "before": {
+        "heights": [
+          195,
+          198
+        ],
+        "feet_cx_spread": 2.11,
+        "max_cx_step": 4.19,
+        "max_min_diff_ratio": 2.37
+      },
+      "after": {
+        "heights": [
+          195,
+          198
+        ],
+        "feet_cx_spread": 2.01,
+        "max_cx_step": 2.6,
+        "max_min_diff_ratio": 2.41
+      }
+    },
+    "look-180-to-337.5": {
+      "before": {
+        "heights": [
+          184,
+          190
+        ],
+        "feet_cx_spread": 1.85,
+        "max_cx_step": 3.92,
+        "max_min_diff_ratio": 2.31
+      },
+      "after": {
+        "heights": [
+          198,
+          198
+        ],
+        "feet_cx_spread": 2.56,
+        "max_cx_step": 2.6,
+        "max_min_diff_ratio": 2.42
+      }
+    }
+  },
+  "gaze_polarity_check": {
+    "157.5": {
+      "skin_cx": 95.56,
+      "iris_cx": 98.82,
+      "offset": 3.25,
+      "iris_pixels": 334
+    },
+    "180": {
+      "skin_cx": 94.32,
+      "iris_cx": 95.12,
+      "offset": 0.8,
+      "iris_pixels": 315
+    },
+    "202.5": {
+      "skin_cx": 94.5,
+      "iris_cx": 88.6,
+      "offset": -5.9,
+      "iris_pixels": 327
+    }
+  },
+  "sprite_sha256": "480b94cdfde286c440dd7b6ed97c963957e02f1e05199682c11f8d1089c09094",
   "runtime_visually_tested": false,
-  "direction_review": "Existing direction pose and blind-review records retained; no new blind review performed."
+  "direction_review": "Row 10 scaled to match Row 9 height (198 px) with symmetric horizontal centroid curve; 157.5° and 202.5° irises shifted via premultiplied diffeomorphic warp and verified visually on zoomed crops."
 }
